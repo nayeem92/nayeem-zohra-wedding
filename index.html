@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#3f0a18">
-<meta name="description" content="A wedding invitation for Abdun Nayeem Khan and Fatematuj Zohra, January 1, 2027, in Dhaka.">
+<meta name="description" content="A wedding invitation for Fatematuj Zohra Karima and Abdun Nayeem Khan, January 1, 2027, in Dhaka.">
 <title>Wedding Invitation &mdash; January 1, 2027 &bull; Dhaka</title>
 <meta name="claude:search" content="An animated wedding invitation for a January 1, 2027 celebration in Dhaka, Bangladesh. Visitors tap a wax seal to open an envelope, then see the couple, venue, a live countdown and the celebration schedule. Burgundy and gold, with falling petals and sparkles; also called a digital wedding card or e-invite.">
 <link href="https://fonts.googleapis.com/css2?family=Allura&family=Pinyon+Script&family=Forum&family=Playfair+Display:wght@400;600&family=Amiri:ital,wght@0,400;0,700;1,400&family=Scheherazade+New:wght@400;700&family=Noto+Serif+Bengali:wght@400;600&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
@@ -398,6 +398,17 @@
   .envelope.open .dr{transform:scaleX(.16);animation:curtR 2s cubic-bezier(.45,0,.2,1) both;}
   @keyframes curtL{0%{transform:scaleX(1) skewX(0);}40%{transform:scaleX(.6) skewX(-5deg);}75%{transform:scaleX(.28) skewX(3deg);}100%{transform:scaleX(.16) skewX(0);}}
   @keyframes curtR{0%{transform:scaleX(1) skewX(0);}40%{transform:scaleX(.6) skewX(5deg);}75%{transform:scaleX(.28) skewX(-3deg);}100%{transform:scaleX(.16) skewX(0);}}
+/* ===== palki doorway ===== */
+  .glow,.door{top:46.67%;height:28.1%;}
+  .glow{left:32.35%;width:35.3%;}
+  .door{width:17.65%;}
+  .dl{left:32.35%;}
+  .dr{left:50%;}
+  .medallion{width:11%;top:59%;}
+/* ===== ten swatches, five per row ===== */
+  .palette .swatches{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px 6px;max-width:420px;margin-left:auto;margin-right:auto;}
+  .palette .sw{width:auto;}
+  .palette .sw span{display:block;font-size:10px;letter-spacing:.02em;}
 /* ===== compact on phones ===== */
   @media (max-width:520px){
     main{padding:52px 12px 24px;}
@@ -603,22 +614,36 @@
         <linearGradient id="sd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f0d484"/><stop offset=".55" stop-color="#c9a24b"/><stop offset="1" stop-color="#a8812f"/></linearGradient>
         <linearGradient id="sr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9a2140"/><stop offset="1" stop-color="#4a0d1c"/></linearGradient>
       </defs>
-      <ellipse cx="170" cy="404" rx="140" ry="8" fill="rgba(0,0,0,.35)"/>
-      <g stroke="#a8812f" stroke-width="1.5">
-        <rect x="66" y="176" width="208" height="164" fill="url(#sw)"/>
-        <rect x="76" y="186" width="188" height="150" fill="url(#sd)"/>
-        <path d="M50 182Q50 110 170 104Q290 110 290 182Z" fill="url(#sr)"/>
-        <path d="M50 182Q50 110 170 104Q290 110 290 182" fill="none" stroke="#e8c877" stroke-width="3"/>
-        <path d="M92 180Q94 130 170 110M248 180Q246 130 170 110M130 180Q132 136 170 110M210 180Q208 136 170 110" fill="none" stroke="#c9a24b" stroke-dasharray="3 4"/>
-        <path d="M50 182H290V190q-15 14-30 0q-15 14-30 0q-15 14-30 0q-15 14-30 0q-15 14-30 0q-15 14-30 0q-15 14-30 0q-15 14-30 0Z" fill="url(#sd)"/>
-        <path d="M170 104V92" stroke-width="2"/><circle cx="170" cy="88" r="5" fill="url(#sd)"/>
-        <path d="M60 198V220M280 198V220" stroke-width="2"/><circle cx="60" cy="224" r="4.5" fill="url(#sd)"/><circle cx="280" cy="224" r="4.5" fill="url(#sd)"/>
-        <path d="M8 296Q30 372 110 384H230Q310 372 332 296Q250 338 170 338Q90 338 8 296Z" fill="url(#sr)"/>
-        <path d="M8 296Q90 338 170 338Q250 338 332 296" fill="none" stroke="#e8c877" stroke-width="3"/>
-        <path d="M34 332Q100 372 170 372Q240 372 306 332" fill="none" stroke="#e8c877" stroke-dasharray="2 5" stroke-width="2"/>
-        <path d="M10 296Q4 276 20 266M330 296Q336 276 320 266" fill="none" stroke="#c9a24b" stroke-width="4" stroke-linecap="round"/>
-        <circle cx="21" cy="265" r="6" fill="url(#sd)"/><circle cx="319" cy="265" r="6" fill="url(#sd)"/>
+      <ellipse cx="170" cy="374" rx="132" ry="8" fill="rgba(0,0,0,.35)"/>
+      <!-- carrying poles -->
+      <g fill="none" stroke-linecap="round">
+        <path d="M68 250C44 250 36 226 6 228M272 250C296 250 304 226 334 228" stroke="#5a2f14" stroke-width="11"/>
+        <path d="M68 247C44 247 36 223 6 225M272 247C296 247 304 223 334 225" stroke="#a8672f" stroke-width="3"/>
+        <path d="M68 214L24 228M272 214L316 228" stroke="#c9a24b" stroke-width="2"/>
       </g>
+      <g fill="url(#sd)"><circle cx="7" cy="228" r="7"/><circle cx="333" cy="228" r="7"/>
+        <rect x="24" y="220" width="6" height="18" rx="2"/><rect x="310" y="220" width="6" height="18" rx="2"/></g>
+      <!-- body -->
+      <rect x="66" y="180" width="208" height="156" rx="4" fill="url(#sr)" stroke="#e8c877" stroke-width="3"/>
+      <rect x="73" y="188" width="194" height="140" fill="none" stroke="#c9a24b" stroke-width="1.5"/>
+      <clipPath id="w80"><rect x="80" y="204" width="24" height="70" rx="12.0"/></clipPath><rect x="80" y="204" width="24" height="70" rx="12.0" fill="#3d0a17"/><g stroke="#e8c877" stroke-width="1" opacity=".85" clip-path="url(#w80)"><path d="M10 204l70 70M10 204l-70 70"/><path d="M18 204l70 70M18 204l-70 70"/><path d="M26 204l70 70M26 204l-70 70"/><path d="M34 204l70 70M34 204l-70 70"/><path d="M42 204l70 70M42 204l-70 70"/><path d="M50 204l70 70M50 204l-70 70"/><path d="M58 204l70 70M58 204l-70 70"/><path d="M66 204l70 70M66 204l-70 70"/><path d="M74 204l70 70M74 204l-70 70"/><path d="M82 204l70 70M82 204l-70 70"/><path d="M90 204l70 70M90 204l-70 70"/><path d="M98 204l70 70M98 204l-70 70"/><path d="M106 204l70 70M106 204l-70 70"/><path d="M114 204l70 70M114 204l-70 70"/><path d="M122 204l70 70M122 204l-70 70"/><path d="M130 204l70 70M130 204l-70 70"/><path d="M138 204l70 70M138 204l-70 70"/><path d="M146 204l70 70M146 204l-70 70"/><path d="M154 204l70 70M154 204l-70 70"/><path d="M162 204l70 70M162 204l-70 70"/><path d="M170 204l70 70M170 204l-70 70"/></g><rect x="80" y="204" width="24" height="70" rx="12.0" fill="none" stroke="#f0d484" stroke-width="2.5"/>
+      <clipPath id="w236"><rect x="236" y="204" width="24" height="70" rx="12.0"/></clipPath><rect x="236" y="204" width="24" height="70" rx="12.0" fill="#3d0a17"/><g stroke="#e8c877" stroke-width="1" opacity=".85" clip-path="url(#w236)"><path d="M166 204l70 70M166 204l-70 70"/><path d="M174 204l70 70M174 204l-70 70"/><path d="M182 204l70 70M182 204l-70 70"/><path d="M190 204l70 70M190 204l-70 70"/><path d="M198 204l70 70M198 204l-70 70"/><path d="M206 204l70 70M206 204l-70 70"/><path d="M214 204l70 70M214 204l-70 70"/><path d="M222 204l70 70M222 204l-70 70"/><path d="M230 204l70 70M230 204l-70 70"/><path d="M238 204l70 70M238 204l-70 70"/><path d="M246 204l70 70M246 204l-70 70"/><path d="M254 204l70 70M254 204l-70 70"/><path d="M262 204l70 70M262 204l-70 70"/><path d="M270 204l70 70M270 204l-70 70"/><path d="M278 204l70 70M278 204l-70 70"/><path d="M286 204l70 70M286 204l-70 70"/><path d="M294 204l70 70M294 204l-70 70"/><path d="M302 204l70 70M302 204l-70 70"/><path d="M310 204l70 70M310 204l-70 70"/><path d="M318 204l70 70M318 204l-70 70"/><path d="M326 204l70 70M326 204l-70 70"/></g><rect x="236" y="204" width="24" height="70" rx="12.0" fill="none" stroke="#f0d484" stroke-width="2.5"/>
+      <g fill="none" stroke="#e8c877" stroke-width="1.5">
+        <rect x="80" y="286" width="24" height="34"/><rect x="236" y="286" width="24" height="34"/>
+        <path d="M92 292l8 11-8 11-8-11ZM248 292l8 11-8 11-8-11Z"/>
+      </g>
+      <path d="M106 318V214Q108 190 138 188Q156 186 170 176Q184 186 202 188Q232 190 234 214V318" fill="none" stroke="url(#sd)" stroke-width="6"/>
+      <rect x="58" y="318" width="224" height="20" rx="3" fill="url(#sd)"/>
+      <path d="M68 328H272" stroke="#6b1230" stroke-width="6" stroke-dasharray="2 10" stroke-linecap="round"/>
+      <path d="M72 338h18l-4 30h-10ZM250 338h18l-4 30h-10Z" fill="url(#sd)" stroke="#a8812f"/>
+      <!-- roof -->
+      <path d="M42 180C70 172 84 112 170 100C256 112 270 172 298 180Q234 166 170 166Q106 166 42 180Z" fill="url(#sr)" stroke="#e8c877" stroke-width="3" stroke-linejoin="round"/>
+      <path d="M170 102C140 112 112 138 100 170M170 102C158 120 146 142 140 167M170 102V166M170 102C182 120 194 142 200 167M170 102C200 112 228 138 240 170" fill="none" stroke="#c9a24b" stroke-width="1.2" stroke-dasharray="2 4"/>
+      <rect x="58" y="176" width="224" height="12" rx="3" fill="url(#sd)"/>
+      <path d="M62 188q6 11 12 0q6 11 12 0q6 11 12 0q6 11 12 0q6 11 12 0q6 11 12 0q6 11 12 0q6 11 12 0q6 11 12 0q6 11 12 0q6 11 12 0q6 11 12 0q6 11 12 0q6 11 12 0q6 11 12 0q6 11 12 0q6 11 12 0q6 11 12 0" fill="url(#sd)"/>
+      <path d="M170 100V82" stroke="#e8c877" stroke-width="3"/>
+      <g fill="url(#sd)"><circle cx="170" cy="94" r="7"/><circle cx="170" cy="83" r="4.5"/><path d="M170 68l5 11h-10Z"/><circle cx="43" cy="179" r="5"/><circle cx="297" cy="179" r="5"/></g>
+      <path d="M47 182v14" stroke="#e8c877" stroke-width="1.5"/><circle cx="47" cy="198" r="4" fill="url(#sd)"/><path d="M43 200l-2 14h12l-2-14Z" fill="#c2274e"/><path d="M293 182v14" stroke="#e8c877" stroke-width="1.5"/><circle cx="293" cy="198" r="4" fill="url(#sd)"/><path d="M289 200l-2 14h12l-2-14Z" fill="#c2274e"/>
     </svg>
     <div class="glow"></div>
     <div class="door dl"></div><div class="door dr"></div>
@@ -634,24 +659,25 @@
     <div class="ornament reveal">&#10053; &#10053; &#10053;</div>
     <div class="bismillah reveal">بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</div>
 
-    <p class="invite-line reveal">With the blessings of the Almighty<br>and the joy in our hearts, we invite you<br>to celebrate with us</p>
+    <p class="parents reveal">
+      With immense joy and love, we,<br>
+      <b>Muhammad Iqbal</b> &amp; <b>Shamima Khan</b>,<br>
+      request the pleasure of your presence<br>at the wedding of our beloved daughter
+    </p>
 
     <div class="names reveal">
-      <span id="groom-name">The Groom</span><span class="amp">&amp;</span><span id="bride-name">The Bride</span>
+      <span id="bride-name">The Bride</span><span class="amp">with</span><span id="groom-name">The Groom</span>
     </div>
 
     <p class="parents reveal">
-      <b id="groom-parents">Abdun Naser Khan</b> &amp; <b>Rubina Khanam</b><br>
-      request the honour of your presence with their son<br><br>
-      <b>Muhammad Iqbal</b> &amp; <b>Shamima Khan</b><br>
-      request the honour of your presence with their daughter
+      Son of <b id="groom-parents">Abdun Naser Khan</b> &amp; <b>Rubina Khanam</b>
     </p>
 
     <div class="divider reveal"></div>
 
     <div class="date-block reveal">
       <div class="big-date"><div class="dow">Friday</div><div class="dmy"><span>January</span><b>1</b><span>2027</span></div></div>
-      <div class="time">7:00 PM &mdash; 12:00 AM</div>
+      <div class="time">7:30 PM</div>
       <div class="venue">
         <div class="venue-name reveal">Phoenix Convention Center</div>
         <a href="https://www.google.com/maps/search/?api=1&query=Phoenix+Convention+Center+Tejgaon+I%2FA+Dhaka" target="_blank" rel="noopener">
@@ -672,11 +698,14 @@
     <details class="palette reveal">
       <summary>Colour palette</summary>
       <div class="swatches">
-        <div class="sw"><i style="background:#e3d0fb"></i><span>Lavender</span></div>
         <div class="sw"><i style="background:#d9e6f5"></i><span>Powder Blue</span></div>
+        <div class="sw"><i style="background:#f6e5e7"></i><span>Petal</span></div>
+        <div class="sw"><i style="background:#efc0bc"></i><span>Tea Rose</span></div>
         <div class="sw"><i style="background:#f2a9bc"></i><span>Blush Pink</span></div>
+        <div class="sw"><i style="background:#e69b97"></i><span>Dusty Rose</span></div>
         <div class="sw"><i style="background:#e2cbb3"></i><span>Sand</span></div>
         <div class="sw"><i style="background:#a9bf98"></i><span>Sage</span></div>
+        <div class="sw"><i style="background:#828c6a"></i><span>Olive</span></div>
         <div class="sw"><i style="background:#6b1230"></i><span>Burgundy</span></div>
       </div>
       <p>Wear what you love &mdash; or, if you&rsquo;d like to match our celebration, these are our colours.</p>
@@ -694,7 +723,7 @@
 <script>
   /* ---------- EDIT THE NAMES HERE ---------- */
   const GROOM = "Abdun Nayeem Khan";
-  const BRIDE = "Fatematuj Zohra";
+  const BRIDE = "Fatematuj Zohra Karima";
   document.getElementById("groom-name").textContent = GROOM;
   document.getElementById("bride-name").textContent = BRIDE;
 
@@ -715,7 +744,7 @@
   env.addEventListener("keydown", e=>{ if(e.key==="Enter"||e.key===" "){ e.preventDefault(); openInvitation(); }});
 
   /* ---------- countdown (Dhaka time, UTC+6) ---------- */
-  const target = new Date("2027-01-01T19:00:00+06:00").getTime();
+  const target = new Date("2027-01-01T19:30:00+06:00").getTime();
   const pad = n => String(n).padStart(2,"0");
   function tick(){
     let d = target - Date.now();
